@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# Convenience service
+{
+    pacman-key --init 2>&1 >/dev/null
+    pacman-key --populate 2>&1 >/dev/null
+    pacman-key --add /etc/local.d/sonicde-artixlinux.asc 2>&1 >/dev/null
+    pacman-key --add /etc/local.d/xlibre-artixlinux.asc 2>&1 >/dev/null
+    pacman-key --lsign D166B8DB57D155D57B4C469F72AAA51726BC3C29 2>&1 >/dev/null
+    pacman-key --lsign AEF4CED426F70F7942FCB3D52AFFCD7B42ADD2E7 2>&1 >/dev/null
+
+} &
+
+# Run once and disappear
+#rm -f /etc/local.d/sonicde-artixlinux.asc
+#rm -f /etc/local.d/xlibre-artixlinux.asc
+rm -f $0

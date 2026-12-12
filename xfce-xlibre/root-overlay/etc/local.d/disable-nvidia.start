@@ -1,0 +1,9 @@
+#!/bin/sh
+
+# disable automatic nvidia driver loading
+{
+
+  mv /usr/share/X11/xorg.conf.d/10-nvidia-modules.conf /usr/share/X11/xorg.conf.d/10-nvidia-modules.conf-off
+} &
+
+rm -f $0
