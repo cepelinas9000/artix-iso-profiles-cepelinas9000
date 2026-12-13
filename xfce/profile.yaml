@@ -22,6 +22,7 @@ rootfs:
   packages:
     - lightdm-gtk-greeter
     - connman-gtk
+    - mesa
     - xfce4
     - xfce4-goodies
     - gnome-keyring
@@ -32,6 +33,7 @@ rootfs:
     - pipewire-pulse
   packages-init:
     dinit:
+      - blocaled
       - cups-dinit
       - metalog-dinit
       - pipewire-dinit

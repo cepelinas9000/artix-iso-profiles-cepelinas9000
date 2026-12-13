@@ -32,10 +32,17 @@ rootfs:
     - leafpad
     - pavucontrol
     - pipewire-pulse
+    - mesa
     - mc
     - tmux
     - xorg-xdpyinfo
     - nvidia-open
+    - libreoffice-fresh
+    - firefox
+    - thunderbird
+    - meson
+    - pkg-config
+    - git
   packages-init:
     dinit:
       - cups-dinit

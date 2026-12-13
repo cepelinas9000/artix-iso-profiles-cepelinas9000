@@ -87,7 +87,7 @@ packages-misc:
   - mpv
 packages-init:
   dinit:
-    - blocaled
+    #- blocaled
     - elogind-dinit
     - dbus-dinit
     - acpid-dinit
